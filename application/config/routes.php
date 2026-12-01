@@ -88,3 +88,6 @@ $route['keranjang'] = 'keranjang_controller/index';
 $route['keranjang/tambah'] = 'keranjang_controller/tambah';
 $route['keranjang/ubah'] = 'keranjang_controller/ubah_keranjang';
 $route['keranjang/hapus'] = 'keranjang_controller/hapus_produk_keranjang';
+#Pesanan
+$route['pesanan'] = 'pesanan_controller/index';
+$route['pesanan/tambah'] = 'pesanan_controller/tambah_pesanan';
